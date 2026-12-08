@@ -7,7 +7,7 @@ import dane from "./dane.js";
 
 function App() {
 
-  // let [listaKsiazek, setListaKsiazek] = useState(dane);
+  let [listaKsiazek, setListaKsiazek] = useState(dane);
 
   return (
     <>
