@@ -1,12 +1,14 @@
-import React from "react";
 import useState from "react";
-import dane from "./dane.js";
-import Naglowek from "./components/Naglowek";
+import Naglowek from "./components/Naglowek.jsx";
 import "./App.css";
-import KartaOgloszenia from "./components/KartaOgloszenia";
+import KartaOgloszenia from "./components/KartaOgloszenia.jsx";
 import Formularz from "./components/Formularz.jsx";
+import dane from "./dane.js";
 
 function App() {
+
+  // let [listaKsiazek, setListaKsiazek] = useState(dane);
+
   return (
     <>
       <Naglowek />
@@ -26,8 +28,10 @@ function App() {
           ))}
         </div>
       </div>
+
 <br />
 <br />
+
       <Formularz />
     </>
   );
