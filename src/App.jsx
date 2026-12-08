@@ -3,6 +3,7 @@ import dane from "./dane.js";
 import Naglowek from "./components/Naglowek";
 import "./App.css";
 import KartaOgloszenia from "./components/KartaOgloszenia";
+import Formularz from "./components/Formularz.jsx";
 
 function App() {
   return (
@@ -24,6 +25,8 @@ function App() {
           ))}
         </div>
       </div>
+
+      <Formularz />
     </>
   );
 }
