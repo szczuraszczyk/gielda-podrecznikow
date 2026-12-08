@@ -1,4 +1,5 @@
 import React from "react";
+import useState from "react";
 import dane from "./dane.js";
 import Naglowek from "./components/Naglowek";
 import "./App.css";
@@ -25,7 +26,8 @@ function App() {
           ))}
         </div>
       </div>
-
+<br />
+<br />
       <Formularz />
     </>
   );
