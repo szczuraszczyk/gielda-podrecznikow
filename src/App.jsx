@@ -1,16 +1,31 @@
-
-import './App.css'
+import React from "react";
+import dane from "./dane.js";
+import Naglowek from "./components/Naglowek";
+import "./App.css";
+import KartaOgloszenia from "./components/KartaOgloszenia";
 
 function App() {
-
   return (
     <>
-      <header className="text-center my-5">
-        <h1 className="py-4">Giełda Podręczników</h1>
-        <p>Witaj na naszej giełdzie podręczników!</p>
-      </header>
+      <Naglowek />
+
+      <div className="container">
+        <div className="row g-3">
+          {dane.map((ksiazka) => (
+            <KartaOgloszenia
+              key={ksiazka.id}
+              tytul={ksiazka.tytul}
+              przedmiot={ksiazka.przedmiot}
+              klasa={ksiazka.klasa}
+              cena={ksiazka.cena}
+              stan={ksiazka.stan}
+              czySprzedane={ksiazka.czySprzedane}
+            />
+          ))}
+        </div>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
